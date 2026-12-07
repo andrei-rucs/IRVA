@@ -124,7 +124,7 @@ public class MeasureDistances : MonoBehaviour
             {
                 /* Draw a line between the last two added points */
                 /* TODO 1.1 Instantiate linePrefab */
-                GameObject line = new GameObject();
+                GameObject line = Instantiate(linePrefab);
                 /* TODO 1.2 Set the position at half the distance between the last two added points */
                 line.transform.position = (points[^1].transform.position + points[^2].transform.position) / 2.0f;
                 /* TODO 1.3 Set rotation: use LookAt function to make the line oriented between the two points */
